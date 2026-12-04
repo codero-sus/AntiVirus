@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Test / tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# AntiVirus runtime artefacts (created when you run a scan)
+quarantine/
+reports/
+.av-cache
+registry/
+# standing trust baseline (per-machine state, not a shared signature)
+data/trust_baseline.json
+
+# Rescue disk build output (rescue build)
+rescue-kit/
+rescue.iso
+
+# Performance benchmark artefacts (perf / compare)
+.av-perf-corpus/
+.av-cache-perf/
+
+# Public feed database (built by `antivirus feeds build`) - generated
+# data, can be hundreds of MB; never committed
+data/feeds/
+
+# Real-world pack corpus (auto-built by `antivirus realworld`)
+samples/realworld/
